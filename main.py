@@ -1,0 +1,6 @@
+#write a program to take a number as input then check if it is odd or even 
+number=int(input("enter any number: "))
+if number %2==0:
+    print(number,"is even")
+else: 
+    print(number,"is odd")
